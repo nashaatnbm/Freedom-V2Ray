@@ -215,11 +215,11 @@ trojan://humanity@162.159.153.4:443?security=tls&sni=www.calmloud.com&type=ws&pa
 trojan://humanity@162.159.253.41:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#%F0%9F%8F%81RELAY-162.159.253.41-1013
 trojan://humanity@162.159.91.211:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#%F0%9F%8F%81RELAY-162.159.91.211-1006
 trojan://humanity@165.215.250.14:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#%F0%9F%87%BA%F0%9F%87%B8US-165.215.250.14-1090
+trojan://humanity@172.64.152.23:443?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=/assignment#🇺🇸 US | 172.64.152.23
 trojan://humanity@172.67.155.199:443?security=tls&sni=www.calmloud.com&type=ws&path=/assignment&Host=www.calmloud.com#%F0%9F%8F%81RELAY-172.67.155.199-1133
 trojan://humanity@172.67.74.2:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#%F0%9F%8F%81RELAY-172.67.74.2-1010
 trojan://humanity@179.255.132.69:443?security=tls&sni=www.cordweave.com#%F0%9F%87%BA%F0%9F%87%B8US-179.255.132.69-5365
 trojan://humanity@185.18.250.245:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#%F0%9F%8F%81RELAY-185.18.250.245-1020
-trojan://humanity@185.18.250.252:443?security=tls&sni=www.calmlunch.com&type=ws&host=www.calmlunch.com&path=/assignment#🇪🇸 ES | 185.18.250.252
 trojan://humanity@188.114.97.4:443?security=tls&sni=www.calmloud.com&type=ws&path=/assignment&Host=www.calmloud.com#%F0%9F%8F%81RELAY-188.114.97.4-1091
 trojan://humanity@198.62.62.23:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#%F0%9F%87%BA%F0%9F%87%B8US-198.62.62.23-1032
 trojan://humanity@45.128.76.242:443?path=/assignment&security=tls&alpn=http/1.1&insecure=0&host=www.trusteeforward.com&type=ws&allowInsecure=0&sni=www.trusteeforward.com#🇳🇱 NL | 45.128.76.242
@@ -234,13 +234,15 @@ trojan://idc117okt@103.226.139.201:443?security=tls#%F0%9F%87%AE%F0%9F%87%A9ID-1
 trojan://iyinglong@18.140.67.76:443?security=tls#%F0%9F%87%B8%F0%9F%87%ACSG-18.140.67.76-6078
 trojan://mainssh-ddoejfv14@95.179.254.136:443?security=tls&sni=frtgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#%F0%9F%87%A9%F0%9F%87%AADE-95.179.254.136-7648
 trojan://mainssh-niwrhf87@108.61.171.167:443?security=tls&sni=getgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#%F0%9F%87%A9%F0%9F%87%AADE-108.61.171.167-8407
+trojan://mainssh-niwrhf87@95.179.246.122:443?security=tls&sni=getgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#%F0%9F%87%A9%F0%9F%87%AADE-95.179.246.122-7650
 trojan://mitivpn@104.16.72.70:443?path=/index.php/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#🇺🇸 US | 104.16.72.70
 trojan://mitivpn@188.114.97.6:443?path=/ed=mitivpn&security=tls&alpn=http/1.1&host=de.mitivpn.global.ssl.b5r.ir&fp=chrome&type=ws&sni=b5r.ir#🇨🇦 CA | 188.114.97.6
 trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443?security=tls&sni=cdn-21.gsmxreality.com&type=grpc&serviceName=443trojan#%F0%9F%8F%81RELAY-172.67.204.84-2690
 trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls#%F0%9F%87%BA%F0%9F%87%B8US-186.241.106.5-5366
-trojan://t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX@78.17.171.140:2053?path=/2fc2ec03a65d451dffa4592d68c43a29?&security=tls&alpn=http/1.1&insecure=0&host=ra-p1.victorycloud.ru&type=ws&allowInsecure=0&sni=ra-p1.victorycloud.ru#🇵🇱 PL | 78.17.171.140
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=/&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 US | 90.98.18.188
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 US | 90.98.18.188
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?type=xhttp&security=tls&path=/&host=klwzpdygb486.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🇺🇸 US | 90.98.49.62
-trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?type=xhttp&security=tls&path=/&host=bx83frq0ekit.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🇺🇸 US | 90.98.45.32
+trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 US | 90.98.49.66
+trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?type=xhttp&security=tls&path=/&host=klwzpdygb486.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🇺🇸 US | 90.98.49.66
+trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=/&security=tls&insecure=0&host=bx83frq0ekit.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#🇺🇸 US | 90.98.45.35
+trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?type=xhttp&security=tls&path=/&host=bx83frq0ekit.global.ssl.fastly.net&mode=auto&sni=office.net&fp=chrome&pinSHA256=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#🇺🇸 US | 90.98.45.35
 trojan://xxoo@138.124.183.216:443?security=tls#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.216-3199
