@@ -1,7 +1,6 @@
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.145.2:443#🇫🇷 FR | 15.188.145.2
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6NDVUZmFLaCtxa3pIWDhuTjVaMFZMZjlBUUhVMmxJUlVOYVZhdHpJR20wbz0@54.217.41.216:443#🇮🇪 IE | 54.217.41.216
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.79.185.165:443#🇩🇪 DE | 3.79.185.165
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6U1JBSWlDbEFpcFlTSWZ4bUVhSGcwKzJCVWdJSGtBc1V0MXJxNEhVVUFLOD0@54.155.81.210:443#🇮🇪 IE | 54.155.81.210
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6ZDc4WlpEem9EM2xIUXpNbG9aRTU0SEoxbC9ObzR0VzdYM3Rha29odGhoTT0@34.246.183.234:443#🇮🇪 IE | 34.246.183.234
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0SHViMmY5SnloRUN5QXEyT3BtME5T@51.79.161.232:443#%F0%9F%87%B8%F0%9F%87%ACSG-51.79.161.232-7311
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#%F0%9F%87%B3%F0%9F%87%B1NL-108.181.124.226-0208
@@ -87,6 +86,7 @@ ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#%F0%9F%87%AC%F0%9F%87%A
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.6:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.6-0204
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.9-0331
 ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@91.201.65.122:9059#%F0%9F%87%AE%F0%9F%87%B9IT-91.201.65.122-5057
+ss://YWVzLTI1Ni1jZmI6QndjQVVaazhoVUZBa0RHTg==@5.188.181.201:9031#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4936
 ss://YWVzLTI1Ni1jZmI6R0E5S3plRWd2ZnhOcmdtTQ==@5.188.181.201:9019#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4926
 ss://YWVzLTI1Ni1jZmI6R2VyZWdldFI4Y3ZRSHpZcg==@5.188.181.201:9030#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-7334
 ss://YWVzLTI1Ni1jZmI6RVhOM1MzZVFwakU3RUp1OA==@5.188.181.201:9027#%F0%9F%87%AA%F0%9F%87%B8ES-5.188.181.201-4923
@@ -234,7 +234,6 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.27:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.27-0191
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.36:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.36-0289
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.45:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.45-0210
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.63:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.63-0493
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.72:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.72-0175
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.81:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.81-0194
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.93.212.90:19999#%F0%9F%87%A8%F0%9F%87%A6CA-178.93.212.90-0188
@@ -578,6 +577,7 @@ trojan://mitivpn@188.114.97.6:443?path=/ed=mitivpn&security=tls&alpn=http/1.1&ho
 trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443?security=tls&sni=cdn-21.gsmxreality.com&type=grpc&serviceName=443trojan#%F0%9F%8F%81RELAY-172.67.204.84-2229
 trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?security=tls#%F0%9F%87%BA%F0%9F%87%B8US-48.102.41.123-4907
 trojan://uThbm8eGmXZ7GKqnWy@nl-4.tr202507.com:443?security=tls#%F0%9F%87%B3%F0%9F%87%B1NL-194.124.216.109-5189
+trojan://xxoo@138.124.183.216:443?security=tls#%F0%9F%87%AA%F0%9F%87%AAEE-138.124.183.216-2738
 trojan://xxoo@us.blazeppn.info:443?security=tls&sni=telewebion.com#%F0%9F%87%A9%F0%9F%87%AADE-157.90.33.73-7083
 vless://00423770-f926-49fc-836e-40709e03df88@48.102.246.82:443?security=reality&encryption=none&pbk=p2EglrQp-8eb4DTjpQQmt7NDMV1nq6O4-gzEHuWSlik&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=watch.step2freedom.com&sid=1e58d6d449e22949#🇳🇱 NL | 48.102.246.82
 vless://06f8e342-d637-490e-9cb4-f47e2a53563e@104.17.148.22:8443?path=/&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=tr63.msi-tech.ir&fp=chrome&type=ws&allowInsecure=0&sni=tr63.msi-tech.ir#🇺🇸 US | 104.17.148.22
@@ -652,7 +652,6 @@ vless://9a597d68-6688-4046-bf24-a5a541e115e0@77.83.198.104:8443?encryption=none&
 vless://9f135709-60a1-4a9b-b31c-78d326d8752a@188.114.97.6:443?mode=stream-one&path=/assignment----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE----VPNCUSTOMIZE&security=tls&alpn=h3,h2,http/1.1&encryption=none&insecure=0&host=www.middle.cc.cd&fp=firefox&type=xhttp&allowInsecure=0&sni=www.middle.cc.cd#🇨🇦 CA | 188.114.97.6
 vless://DIGIV2RAY@www.speedtest.net:2052?path=/tm-Digiv2-__teldIGIv2__-DIGIV&security=none&encryption=none&host=www.warzesh3.com.ftp.debian.org.digikala.org.www.speedtest.net.cloudflare.com.par31games.ir.&type=httpupgrade#🇺🇸 US | 104.17.147.22
 vless://DIGIV2RAY@www.speedtest.net:2052?path=/tm-Digiv2-__teldIGIv2__-DIGiv&security=none&encryption=none&host=www.speedtest.net.ftp.debian.org.www.digikala.com.cloudflare.com.farsr0id.ir.&type=ws#🇺🇸 US | 104.17.147.22
-vless://a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:8080?security=reality&encryption=mlkem768x25519plus.native.0rtt.Swectew2S69NRStW9jFzZtiZUIogbr8FpmAVLFkKa1Q&pbk=H0mrmON6GtWiv5v8ar3r10qn08UYQVx11m9ov7JWW08&headerType=none&fp=chrome&spx=/3d2922d4f259695&type=tcp&sni=www.sony.sk&sid=933ce0#🇩🇪 DE | 91.107.190.29
 vless://a152c293-96cd-403a-af32-ff9a2d6d0340@bugfreenet.outlineishere.cv:808?path=/&security=tls&alpn=h2,http/1.1,h3&encryption=mlkem768x25519plus.native.0rtt.9gJW9eRFFnA22uI5gdJDOH7x0vEQRjadp7y3YE2ieHI&insecure=0&host=bugfreenet.outlineishere.cv&fp=chrome&type=httpupgrade&allowInsecure=0&sni=bugfreenet.outlineishere.cv#🇩🇪 DE | 91.107.190.29
 vless://ad356e93-cc14-417d-9f4e-32376d03f5b7@104.20.6.134:2096?path=/ws&security=tls&encryption=none&insecure=0&host=newgen14.hozheen.ir&type=ws&allowInsecure=0&sni=4dcb0d80784f3081.hozheen.ir#🇺🇸 US | 104.20.6.134
 vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&allowInsecure=0&sni=voucherportal.cleanfoodshop.org#🇩🇪 DE | 179.254.166.6
